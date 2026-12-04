@@ -5,7 +5,8 @@ ENTRY = "Appeal Denied (And So Is My Prompt)"
 
 
 def main() -> None:
-    print(ENTRY)
+    # flush so the line is emitted even when stdout is piped.
+    print(ENTRY, flush=True)
 
 
 if __name__ == "__main__":
